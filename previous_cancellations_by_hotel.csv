@@ -1,0 +1,13 @@
+arrival_date_year,hotel,previous_cancellation_group,bookings,canceled,cancellation_rate
+2015,City Hotel,One or more previous cancellations,3702,3680,99.40572663425175
+2015,City Hotel,Zero previous cancellations,9980,2324,23.286573146292586
+2015,Resort Hotel,One or more previous cancellations,733,709,96.72578444747613
+2015,Resort Hotel,Zero previous cancellations,7581,1429,18.84975596886954
+2016,City Hotel,One or more previous cancellations,1495,1311,87.6923076923077
+2016,City Hotel,Zero previous cancellations,36645,14096,38.46636648928913
+2016,Resort Hotel,One or more previous cancellations,276,194,70.28985507246377
+2016,Resort Hotel,Zero previous cancellations,18291,4736,25.89251544475425
+2017,City Hotel,One or more previous cancellations,192,27,14.0625
+2017,City Hotel,Zero previous cancellations,27316,11664,42.70024893835115
+2017,Resort Hotel,One or more previous cancellations,86,21,24.418604651162788
+2017,Resort Hotel,Zero previous cancellations,13093,4033,30.802719010158096

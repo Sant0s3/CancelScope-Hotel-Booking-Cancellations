@@ -189,3 +189,26 @@ The project will include:
 - `figures/` containing at least six PNG figures and an interactive Plotly HTML chart.
 
 All analysis will be reproducible, with a fixed random seed of 42 wherever randomness is used.
+
+
+## Time-Separated Holdout Check
+
+**Pre-registered hypothesis:** H4 — Bookings with at least one previous cancellation will have a higher current booking cancellation rate than bookings with zero previous cancellations.
+
+**Holdout period:** January–August 2017.
+
+**Comparison period:** January–August 2015–2016, used to provide a comparable seasonal reference.
+
+**Grouping:**
+- Zero previous cancellations.
+- One or more previous cancellations.
+
+**Primary statistical test:** Chi-square test of independence on the 2017 observations.
+
+**Effect size:** Cramer's V.
+
+**Additional reporting:** Group sample sizes, cancellation rates, and 95% Wilson confidence intervals.
+
+**Decision rule:** Assess the association at alpha = 0.05. Compare the direction and magnitude with the earlier period.
+
+**Limitation:** The 2017 data appeared in an earlier all-years statistical analysis. Therefore, this is a time-separated consistency check, not a fully independent or blind validation.
